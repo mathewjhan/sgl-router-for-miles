@@ -1,0 +1,27 @@
+tests/spec/generate.rs
+  s_09e20f2a991141::t_d3a1b96b8c0fbc 12,62,129
+src/protocols/generate.rs
+  s_09e20f2a991141::t_d3a1b96b8c0fbc 105-108
+src/protocols/chat.rs
+  s_09e20f2a991141::t_d3a1b96b8c0fbc 372-375
+tests/spec/chat_completion.rs
+  s_09e20f2a991141::t_d3a1b96b8c0fbc 583,643,740
+tests/routing/test_openai_routing.rs
+  s_09e20f2a991141::t_d3a1b96b8c0fbc 622
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "003c05ca9829e66abd65aec9ebc758b826c39042",
+  "prompts": {},
+  "sessions": {
+    "s_09e20f2a991141": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20f44-6fcc-7542-9276-dbb345c280de",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Mathew Han <mathewjhan@gmail.com>"
+    }
+  }
+}
