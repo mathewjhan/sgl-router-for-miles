@@ -619,6 +619,7 @@ async fn test_unsupported_endpoints() {
         return_routed_experts: false,
         return_sampling_mask: None,
         sampling_logprobs_mode: None,
+        sampling_distribution_samples: None,
         return_flat_raw_output_top_logprobs: None,
         return_flat_raw_top_logprobs_b64: None,
         return_flat_raw_sampling_mask: None,

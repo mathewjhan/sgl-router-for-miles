@@ -369,6 +369,10 @@ pub struct ChatCompletionRequest {
     #[serde(skip_serializing_if = "Option::is_none")]
     pub sampling_logprobs_mode: Option<String>,
 
+    /// Independent draws per generated token, forwarded to the SGLang worker.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub sampling_distribution_samples: Option<u32>,
+
     /// Return sampling masks as flat arrays in response metadata (SGLang extension)
     #[serde(default)]
     pub return_flat_raw_sampling_mask: bool,

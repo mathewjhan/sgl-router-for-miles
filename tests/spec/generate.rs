@@ -9,6 +9,7 @@ fn test_generate_extension_fields_roundtrip() {
         "return_hidden_states": true,
         "return_routed_experts": true,
         "sampling_logprobs_mode": "support",
+        "sampling_distribution_samples": 64,
         "return_flat_raw_output_top_logprobs": true,
         "return_flat_raw_top_logprobs_b64": true,
         "return_flat_raw_sampling_mask": true,
@@ -58,6 +59,7 @@ fn test_generate_extension_fields_roundtrip() {
     assert_eq!(serialized["return_hidden_states"], true);
     assert_eq!(serialized["return_routed_experts"], true);
     assert_eq!(serialized["sampling_logprobs_mode"], "support");
+    assert_eq!(serialized["sampling_distribution_samples"], 64);
     assert_eq!(serialized["return_flat_raw_output_top_logprobs"], true);
     assert_eq!(serialized["return_flat_raw_top_logprobs_b64"], true);
     assert_eq!(serialized["return_flat_raw_sampling_mask"], true);
@@ -124,6 +126,7 @@ fn test_generate_optional_fields_omitted_when_none() {
         "min_dynamic_patch",
         "lora_backfill_paths",
         "sampling_logprobs_mode",
+        "sampling_distribution_samples",
         "return_flat_raw_output_top_logprobs",
         "return_flat_raw_top_logprobs_b64",
         "return_flat_raw_sampling_mask",
