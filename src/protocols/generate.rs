@@ -102,6 +102,10 @@ pub struct GenerateRequest {
     #[serde(skip_serializing_if = "Option::is_none")]
     pub sampling_logprobs_mode: Option<String>,
 
+    /// Independent draws per generated token, forwarded to the SGLang worker.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub sampling_distribution_samples: Option<u32>,
+
     /// Return output top logprobs as flat arrays in response metadata
     #[serde(skip_serializing_if = "Option::is_none")]
     pub return_flat_raw_output_top_logprobs: Option<bool>,

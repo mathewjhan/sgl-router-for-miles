@@ -580,6 +580,7 @@ fn test_sglang_extension_fields_roundtrip() {
         "return_routed_experts": true,
         "return_sampling_mask": true,
         "sampling_logprobs_mode": "support",
+        "sampling_distribution_samples": 64,
         "return_flat_raw_sampling_mask": true,
         "return_flat_raw_sampling_mask_b64": true,
         "return_outputs_via_store": true,
@@ -639,6 +640,7 @@ fn test_sglang_extension_fields_roundtrip() {
     assert_eq!(serialized["return_routed_experts"], true);
     assert_eq!(serialized["return_sampling_mask"], true);
     assert_eq!(serialized["sampling_logprobs_mode"], "support");
+    assert_eq!(serialized["sampling_distribution_samples"], 64);
     assert_eq!(serialized["return_flat_raw_sampling_mask"], true);
     assert_eq!(serialized["return_flat_raw_sampling_mask_b64"], true);
     assert_eq!(serialized["return_outputs_via_store"], true);
@@ -735,6 +737,7 @@ fn test_sglang_optional_fields_omitted_when_none() {
         "priority", "bootstrap_host", "bootstrap_port", "bootstrap_room",
         "routed_dp_rank", "disagg_prefill_dp_rank", "data_parallel_rank",
         "sampling_logprobs_mode",
+        "sampling_distribution_samples",
         "return_outputs_via_store",
         "mm_token_expansion_start_len",
         "replay_layer_splits",
